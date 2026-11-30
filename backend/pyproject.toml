@@ -30,7 +30,7 @@ dependencies = [
 dev = [
     "pytest>=9.2.0",
     "httpx>=0.28.1",
-    "time-machine>=3.5.1",
+    "time-machine>=3.6.0",
     "ruff>=0.17.6",
 ]
 # Only used by scripts/screenshots/ (README screenshot regeneration) —
