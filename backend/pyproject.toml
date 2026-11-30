@@ -23,7 +23,7 @@ dependencies = [
     "requests>=2.34.2",
     "acme>=5.10.0",
     "dnspython>=2.9.1",
-    "python-multipart>=0.0.33",
+    "python-multipart>=0.0.34",
 ]
 
 [project.optional-dependencies]
